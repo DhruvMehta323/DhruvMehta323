@@ -24,7 +24,9 @@ If you have an exciting project or collaboration in mind, feel free to reach out
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:dmeht35@uic.edu)
 
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=DhruvMehta323)](https://git.io/streak-stats)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DhruvMehta323&show_icons=true&theme=dark&include_all_commits=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DhruvMehta323&layout=compact&theme=dark)
 
 
 <!--

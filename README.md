@@ -25,8 +25,9 @@ If you have an exciting project or collaboration in mind, feel free to reach out
 
 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DhruvMehta323&show_icons=true&theme=dark&include_all_commits=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DhruvMehta323&layout=compact&theme=dark)
+
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=DhruvMehta323&theme=dark)](https://git.io/streak-stats)
 
 
 <!--
